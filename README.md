@@ -89,3 +89,5 @@ npx serve .
 ## Contato
 
 **matatlantica@cetene.gov.br**
+
+© 2026 LAPAB/CETENE e LICSE. Todos os direitos reservados.
